@@ -253,21 +253,4 @@ The core PrestaShop application was deployed on AWS using separate web and datab
 
 The database remains in the public subnet and HTTPS is not configured. These limitations are documented transparently, with recommended improvements for a more secure and production-ready deployment.
 
-## Repository safety
 
-Do not commit private keys, database passwords, AWS access keys, production configuration files containing secrets, or database backups to a public repository.
-
-Suggested `.gitignore` entries:
-
-```gitignore
-.env
-.env.*
-*.pem
-*.key
-config/settings.inc.php
-app/config/parameters.php
-prestashop_db_backup.sql
-prestashop_db_backup.sql.tmp
-```
-
-Review the repository contents before pushing. Do not upload production secrets or database backups.
